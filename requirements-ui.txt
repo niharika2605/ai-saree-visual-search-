@@ -1,0 +1,2 @@
+# Additional dependencies for Streamlit Web Presentation Layer
+streamlit>=1.35.0

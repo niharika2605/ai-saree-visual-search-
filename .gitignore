@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Downloaded source images
+data/images/*
+!data/images/.gitkeep
+
+# Required deployment index
+data/index/*
+!data/index/saree_visual.faiss
+!data/index/saree_metadata.json
+!data/index/.gitkeep
+
+# Generated/local diagnostics
+data/index/download_failures.json
+outputs/
+work/
+
+# Local diagnostics
+*.log
+# Local source dataset
+byrappa_tejas_31july.csv
+
+# Temporary Streamlit uploads
+data/temp_uploads/*
+!data/temp_uploads/.gitkeep
